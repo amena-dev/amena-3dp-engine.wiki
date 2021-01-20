@@ -6,3 +6,4 @@ Loop the following flow
 - Delete S3 input image.
 - Generate a 3dphoto from the input image.
 - Put the output image to the output bucket in S3.
+    - If any error occurs, output error.json to the S3 output bucket.
